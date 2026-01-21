@@ -1,0 +1,8 @@
+
+{
+  "name": "EcoRecycle - 绿色衣物回收平台",
+  "description": "一个专业的旧衣回收应用，帮助用户轻松实现断舍离，同时为环保事业贡献力量。",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
